@@ -2,8 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>https://xgdebug.com/tags/bullshit/</loc>
+    <lastmod>2026-12-20T12:50:19+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/tags/bullshit/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/tags/bullshit/"
+                />
+  </url><url>
     <loc>https://xgdebug.com/posts/</loc>
-    <lastmod>2026-11-06T04:58:20+00:00</lastmod>
+    <lastmod>2026-12-20T12:50:19+00:00</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
     <xhtml:link
@@ -15,6 +30,96 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://xgdebug.com/posts/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/posts/life/five-schools-fail-to-teach-enough-skills/</loc>
+    <lastmod>2026-12-20T12:50:19+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/posts/life/%E4%BA%94%E7%A7%8D%E5%AD%A6%E6%A0%A1%E6%9C%AA%E5%BF%85%E6%95%99%E5%BE%97%E8%B6%B3%E5%A4%9F%E5%A5%BD%E7%9A%84%E8%83%BD%E5%8A%9B/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/posts/life/five-schools-fail-to-teach-enough-skills/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/posts/life/</loc>
+    <lastmod>2026-12-20T12:50:19+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/posts/life/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/posts/life/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/tags/notebook/</loc>
+    <lastmod>2026-12-20T12:50:19+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/tags/notebook/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/tags/notebook/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/tags/</loc>
+    <lastmod>2026-12-20T12:50:19+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/tags/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/</loc>
+    <lastmod>2026-12-20T12:50:19+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/posts/life/when-future-disappears/</loc>
+    <lastmod>2026-12-06T09:37:17+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/posts/life/%E6%9C%AA%E6%9D%A5%E4%BB%8E%E4%BD%95%E6%97%B6%E5%BC%80%E5%A7%8B%E6%B6%88%E5%A4%B1/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/posts/life/when-future-disappears/"
                 />
   </url><url>
     <loc>https://xgdebug.com/posts/philosophy/</loc>
@@ -62,36 +167,6 @@
                 href="https://xgdebug.com/posts/philosophy/%E8%AF%86%E4%BA%BA_%E8%AF%86%E4%BA%8B_%E8%AF%86%E5%B1%80_30%E6%9D%A1%E7%94%9F%E5%AD%98%E6%99%BA%E6%85%A7/"
                 />
   </url><url>
-    <loc>https://xgdebug.com/tags/</loc>
-    <lastmod>2026-11-06T04:58:20+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/tags/"
-                />
-  </url><url>
-    <loc>https://xgdebug.com/</loc>
-    <lastmod>2026-11-06T04:58:20+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/"
-                />
-  </url><url>
     <loc>https://xgdebug.com/posts/economics/</loc>
     <lastmod>2026-09-20T11:41:57+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -135,6 +210,66 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://xgdebug.com/posts/economics/%E6%8A%95%E8%B5%84%E7%9A%84%E7%AC%AC%E4%B8%80%E6%9D%A1%E8%A7%84%E5%88%99%E6%98%AF%E4%B8%8D%E8%A6%81%E4%BA%8F%E9%92%B1_%E7%AC%AC%E4%BA%8C%E6%9D%A1%E8%A7%84%E5%88%99%E6%98%AF%E6%B0%B8%E8%BF%9C%E4%B8%8D%E8%A6%81%E5%BF%98%E8%AE%B0%E7%AC%AC%E4%B8%80%E6%9D%A1/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/tags/investment/</loc>
+    <lastmod>2026-08-11T11:13:09+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/tags/investment/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/tags/investment/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/series/</loc>
+    <lastmod>2026-08-11T11:13:09+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/series/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/posts/economics/market-crash-is-normal/</loc>
+    <lastmod>2026-08-11T11:13:09+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/posts/economics/market_crashes_are_part_of_the_process_not_the_end_of_the_world/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/posts/economics/market-crash-is-normal/"
+                />
+  </url><url>
+    <loc>https://xgdebug.com/series/the-simple-path-to-wealth/</loc>
+    <lastmod>2026-08-11T11:13:09+00:00</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+    <xhtml:link
+                rel="alternate"
+                hreflang="zh-cn"
+                href="https://xgdebug.com/zh/series/the-simple-path-to-wealth/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://xgdebug.com/series/the-simple-path-to-wealth/"
                 />
   </url><url>
     <loc>https://xgdebug.com/posts/economics/stop-fighting-cycles-and-stop-believing-in-the-hard-work/</loc>
@@ -210,21 +345,6 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://xgdebug.com/posts/life/survive-low-trust-society/"
-                />
-  </url><url>
-    <loc>https://xgdebug.com/posts/life/</loc>
-    <lastmod>2026-05-07T06:21:27+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/posts/life/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/posts/life/"
                 />
   </url><url>
     <loc>https://xgdebug.com/tags/business/</loc>
@@ -512,21 +632,6 @@
                 href="https://xgdebug.com/posts/history/homeland-god-nationalism-religious-essence/"
                 />
   </url><url>
-    <loc>https://xgdebug.com/tags/investment/</loc>
-    <lastmod>2025-12-13T01:20:45+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/tags/investment/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/tags/investment/"
-                />
-  </url><url>
     <loc>https://xgdebug.com/posts/investment/blizzard-is-here-letter-to-future-self/</loc>
     <lastmod>2025-12-13T01:20:45+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -767,21 +872,6 @@
                 href="https://xgdebug.com/posts/philosophy/psychology/hala-buzdar-effect-communication-art/"
                 />
   </url><url>
-    <loc>https://xgdebug.com/tags/notebook/</loc>
-    <lastmod>2025-07-17T02:47:52+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/tags/notebook/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/tags/notebook/"
-                />
-  </url><url>
     <loc>https://xgdebug.com/posts/self/</loc>
     <lastmod>2025-07-17T02:47:52+00:00</lastmod>
     <changefreq>weekly</changefreq>
@@ -1005,21 +1095,6 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://xgdebug.com/series/poor-charlies-almanack/"
-                />
-  </url><url>
-    <loc>https://xgdebug.com/series/</loc>
-    <lastmod>2025-05-08T00:37:28+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/series/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/series/"
                 />
   </url><url>
     <loc>https://xgdebug.com/posts/philosophy/psychology/why-people-obey-reasoned-commands/</loc>
@@ -1380,21 +1455,6 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://xgdebug.com/posts/investment/finance/achieving-financial-independence-through-savings-and-investing/"
-                />
-  </url><url>
-    <loc>https://xgdebug.com/series/the-simple-path-to-wealth/</loc>
-    <lastmod>2025-04-18T22:04:26+00:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/series/the-simple-path-to-wealth/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/series/the-simple-path-to-wealth/"
                 />
   </url><url>
     <loc>https://xgdebug.com/posts/self/study/umbrella-reading-notes/</loc>
@@ -2040,21 +2100,6 @@
                 rel="alternate"
                 hreflang="en-US"
                 href="https://xgdebug.com/posts/investment/stock/speculation-is-a-negative-sum-game-my-lessons/"
-                />
-  </url><url>
-    <loc>https://xgdebug.com/tags/bullshit/</loc>
-    <lastmod>2024-12-29T23:28:48+08:00</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-    <xhtml:link
-                rel="alternate"
-                hreflang="zh-cn"
-                href="https://xgdebug.com/zh/tags/bullshit/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="https://xgdebug.com/tags/bullshit/"
                 />
   </url><url>
     <loc>https://xgdebug.com/posts/philosophy/bullshit/why-do-i-hate-dialectic/</loc>
